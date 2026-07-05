@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме - Владимир Чащин</title>
+    <style>
+    :root {
+        --primary-color: #1a204c;
+        --secondary-color: #2d3748;
+        --accent-color: #3182ce;
+        --text-color: #4a5568;
+        --light-bg: #f7fafc;
+        --border-color: #e2e8f0;
+    }
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        background-color: #e2e8f0;
+        color: var(--text-color);
+        line-height: 1.5;
+        padding: 40px 0;
+    }
+
+    .resume-container {
+        width: 234mm;
+        height: 325mm;
+        zoom: 0.9;
+        margin: 0 auto;
+        background: #ffffff;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+        position: relative;
+    }
+
+    header {
+        background-color: var(--primary-color);
+        color: #ffffff;
+        padding: 20px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .header-text {
+        flex: 1;
+        text-align: left;
+    }
+
+    header h1 { font-size: 2.2rem; margin-bottom: 5px; }
+    header h2 { font-size: 1.3rem; color: #bec8d4; }
+
+    .content {
+        display: flex;
+        flex: 1;
+    }
+
+    .sidebar {
+        width: 32%;
+        background-color: var(--light-bg);
+        padding: 30px 20px;
+        border-right: 1px solid var(--border-color);
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .main-content {
+        width: 68%;
+        padding: 25px 30px;
+    }
+
+    h3 {
+        color: var(--primary-color);
+        font-size: 0.9rem;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+        border-bottom: 2px solid var(--accent-color);
+        display: inline-block;
+        padding-bottom: 3px;
+    }
+
+    h4 {
+        padding-top: 8px;
+    }
+
+    .section { margin-bottom: 18px; }
+
+    .skills-list { list-style: none; }
+    .skills-list li {
+        background-color: #edf2f7;
+        padding: 4px 10px;
+        border-radius: 4px;
+        margin-bottom: 5px;
+        font-size: 0.85rem;
+        font-weight: 500;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .job { margin-bottom: 16px; page-break-inside: avoid; break-inside: avoid;}
+    .job-header { display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .job-title { font-weight: 700; color: var(--secondary-color); font-size: 1rem; }
+    .job-meta { font-size: 0.85rem; color: #718096; text-align: right; min-width: 150px; }
+    .job ul { padding-left: 18px; font-size: 0.9rem; }
+
+    .contact-item {
+        margin-bottom: 8px;
+        font-size: 0.9rem;
+    }
+
+    @media print {
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        .resume-container {
+            width: 100%;
+            height: 100%;
+            margin: 0 !important;
+            padding: 0 !important;
+            border: none !important;
+            border-radius: 0 !important;
+            box-shadow: none !important;
+        }
+        body {
+            margin: 0 !important;
+            padding: 0 !important;
+            background: white !important;
+        }
+    }
+    </style>
+</head>
+<body>
+
+    <div class="resume-container">
+        <header>
+            <div class="header-text">
+                <h1>Чащин Владимир Александрович</h1>
+                <h2>Junior Data Scientist / ML / C++ Engineer (Computer Vision)</h2>
+            </div>
+        </header>
+
+        <div class="content">
+            <aside class="sidebar">
+                <div class="section">
+                    <h3>Контакты</h3>
+                    <div class="contact-item">
+                        <strong>Telegram (Связь)</strong><br>
+                        <a href="https://t.me/Flkodt" style="color: var(--accent-color); text-decoration: none;">@Flkodt</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>GitHub</strong><br>
+                        <a href="https://github.com/kodt2" style="color: var(--accent-color); text-decoration: none;">github.com/kodt2</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Город</strong><br>
+                        Нижний Новгород
+                    </div>
+                    <div class="contact-item" style="font-size: 0.75rem; color: #718096; margin-top: 10px;">
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Навыки</h3>
+                    <ul class="skills-list">
+                        <li>Python (PyTorch, OpenCV)</li>
+                        <li>Computer Vision (Object Detection)</li>
+                        <li>C++17, C, CUDA, OpenMP</li>
+                        <li>Алгоритмы реального времени</li>
+                        <li>OpenGL (Шейдеры, Симуляции)</li>
+                        <li>Docker, CMake, Git</li>
+                        <li>Численные методы, ЛинАл</li>
+                        <li>PostgreSQL, MinIO</li>
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h3>Образование</h3>
+                    <div class="education-item">
+                        <h4>ННГУ им. Н.И. Лобачевского</h4>
+                        <p>Институт ИТММ</p>
+                        <p>Программирование, <strong>3 курс</strong></p>
+                        <h4 style="margin-top: 5px;">Английский язык</h4>
+                        <p>Уровень B1 (Lingva Academia)</p>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Достижения</h3>
+                    <div class="education-item">
+                        <p>• <strong>100 баллов</strong> ЕГЭ по физике</p>
+                        <p>• Призер профильных олимпиад по физике и математике</p>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="main-content">
+                <div class="section summary">
+                    <h3>Профессиональный профиль</h3>
+                    <p><strong>ML / C++ разработчик</strong> на стыке Computer Vision и системного программирования. Специализируюсь на <strong>обработке видеопотоков, детекции объектов</strong> и оптимизации алгоритмов реального времени (CUDA, C++). Обладаю сильной математической базой (численные методы, линейная алгебра), опытом разработки высоконагруженных ML-пайплайнов и проектирования 3D-симуляций данных. Умею эффективно работать и лидировать в кросс-функциональных мини-командах.</p>
+                </div>
+
+                <div class="section">
+                    <h3>Проекты и Опыт</h3>
+
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Высокопроизводительный Super-Resolution движок (C++ / CUDA)</div>
+                            <div class="job-meta">Внутренний конкурс ИТММ</div>
+                        </div>
+                        <ul>
+                            <li><strong>Руководство командой из 3 человек</strong>, проектирование архитектуры ядра высокопроизводительного инференс-движка нейросети для обработки изображений.</li>
+                            <li>Разработка вычислительного модуля на <strong>C++17</strong> с интеграцией библиотеки <strong>Eigen</strong> для оптимизации матричных операций.</li>
+                            <li>Написание кастомных <strong>CUDA-кернелов</strong> и оптимизация работы с памятью через Shared Memory для минимизации задержек (Latency) при обработке кадров.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Конвейер обработки 3D-данных для CV/ML моделей</div>
+                            <div class="job-meta">Исследовательский проект</div>
+                        </div>
+                        <ul>
+                            <li>Проектирование и перенос с Python на <strong>C++17</strong> производительной системы обработки датасета из <strong>700 000 моделей</strong> под задачи AI-сегментации.</li>
+                            <li>Реализация запекания текстур и генерации карт глубин с использованием кастомных <strong>OpenGL шейдеров</strong> (база для построения цифровых симуляций окружения).</li>
+                            <li>Разработка распределенной архитектуры обработки (2 вычислительных узла + хранилище <strong>MinIO</strong>) для обеспечения максимальной утилизации GPU.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Yandex ML Challenge</div>
+                            <div class="job-meta">Хакатон / Соревнование | 2026</div>
+                        </div>
+                        <ul>
+                            <li>Разработка и оптимизация пайплайна предсказания кадров / изображений в промежуточные моменты времени.</li>
+                            <li><strong>Результат:</strong> вошел в число сильнейших участников, набрав <strong>58.87 баллов</strong> на Private-тесте (топ-результат — 61.28) среди 530+ опытных ML-инженеров.</li>
+                        </ul>
+                    </div>
+
+                    <div class="job">
+                        <div class="job-header">
+                            <div class="job-title">Оптимизация инфраструктуры и интеграция NLP (Python)</div>
+                            <div class="job-meta">Студсовет ИИТММ</div>
+                        </div>
+                        <ul>
+                            <li><strong>Fine-tuning и деплой ruT5 модели</strong> для интеллектуального распознавания и классификации пользовательских текстовых запросов.</li>
+                            <li>Автоматизация микросервисов, развертывание окружения на Linux-серверах (Docker), организация логирования и мониторинга систем.</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </main>
+        </div>
+    </div>
+
+</body>
+</html>
